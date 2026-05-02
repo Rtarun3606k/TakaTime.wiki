@@ -1,5 +1,3 @@
-
-## Customization & Themes
 Welcome to the Customization & Themes guide! TakaTime is designed to seamlessly blend with your personal aesthetic, whether you are viewing your stats locally in the terminal or displaying them on your GitHub Profile. This page covers how to apply our 15+ pre-built color palettes (like Catppuccin, Nord, and Dracula), switch themes on the fly inside your interactive dashboard, and use advanced configuration flags to override specific hex colors for your automated weekly reports.
 
 ### Taka Report Customization & Themes
