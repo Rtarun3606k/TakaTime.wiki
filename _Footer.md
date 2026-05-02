@@ -1,5 +1,3 @@
----
-
 <div align="center">
   <p>
     Built with ❤️ by <a href="https://github.com/Rtarun3606k">Tarun</a> and the <strong>TakaTime</strong> Community.<br>
