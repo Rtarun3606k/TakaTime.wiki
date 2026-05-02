@@ -4,7 +4,7 @@ Welcome to the Customization & Themes guide! TakaTime is designed to seamlessly 
 
 Taka-Report supports full customization through command-line flags. You can choose from pre-built themes or override specific colors to match your GitHub profile aesthetic.
     
- -  ### 1. Base Themes
+### 1. Base Themes
     Use the `-theme` flag to apply a pre-configured color palette.  
     **Default:** `dark`
       
@@ -29,10 +29,10 @@ Taka-Report supports full customization through command-line flags. You can choo
 | `material` | Material Dark UI Theme |
 | `synthwave` | Retro Synthwave Neon Colors |
     
-    **Usage Example:**
-    ```bash
-    ./taka-report -theme nord
-    ```
+**Usage Example:**
+```bash
+./taka-report -theme nord
+```
 
 - ## Configuration Parameters
 
