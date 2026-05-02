@@ -12,6 +12,8 @@
 * [Latest Releases](https://github.com/Rtarun3606k/TakaTime/releases)
 
 ### Getting Started
+* [How it works](https://github.com/Rtarun3606k/TakaTime/wiki/How-it-works)
+* [Feature Support](https://github.com/Rtarun3606k/TakaTime/wiki/Feature-Support)
 * [Installation & Database Setup](https://github.com/Rtarun3606k/TakaTime/wiki/Installation-&-Database-Setup)
 * [GitHub Profile Stats](https://github.com/Rtarun3606k/TakaTime/wiki/GitHub-Profile-Stats)
 
