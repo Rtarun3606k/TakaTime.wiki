@@ -17,7 +17,7 @@
 
 ### Configuration
 * [Customization & Themes](https://github.com/Rtarun3606k/TakaTime/wiki/Customization-&-Themes)
-* [Dashboard Commands](https://github.com/Rtarun3606k/TakaTime/wiki/Home#dashboard) *(Optional: link to specific headers if you want)*
+* [Dashboard Commands](https://github.com/Rtarun3606k/TakaTime/wiki/Home#dashboard)
 
 ### Support
 * [Troubleshooting & FAQ](https://github.com/Rtarun3606k/TakaTime/wiki/Troubleshooting)
